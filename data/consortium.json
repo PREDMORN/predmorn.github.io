@@ -1,0 +1,27 @@
+{
+  "_howto": "institutions: partner centres. projects: active consortium studies (title, lead centres, status). Keep text public-safe.",
+  "lead": {
+    "name": "Laia Humbert-Vidan, PhD",
+    "role": "Consortium lead",
+    "affiliation": "Vall d'Hebron Institute of Oncology (VHIO), Barcelona",
+    "email": "laiahumbert@vhio.net"
+  },
+  "institutions": [
+    { "name": "Guy's and St Thomas' NHS Foundation Trust / King's College London", "short": "GSTT / KCL", "city": "London", "country": "United Kingdom" },
+    { "name": "The University of Texas MD Anderson Cancer Center", "short": "MD Anderson", "city": "Houston, TX", "country": "United States" },
+    { "name": "Odense University Hospital", "short": "OUH", "city": "Odense", "country": "Denmark" },
+    { "name": "University Medical Center Groningen", "short": "UMCG", "city": "Groningen", "country": "Netherlands" },
+    { "name": "Erasmus MC Cancer Institute", "short": "Erasmus MC", "city": "Rotterdam", "country": "Netherlands" },
+    { "name": "Catalan Institute of Oncology Girona", "short": "ICO Girona", "city": "Girona", "country": "Spain" },
+    { "name": "Health Sciences North Research Institute", "short": "HSNRI", "city": "Sudbury, ON", "country": "Canada" },
+    { "name": "Princess Margaret Cancer Centre", "short": "PMCC", "city": "Toronto, ON", "country": "Canada" }
+  ],
+  "projects": [
+    { "title": "Phase I multi-institutional ORN NTCP model", "leads": "GSTT / KCL", "status": "Published" },
+    { "title": "Principal component analysis of mandible dose-response", "leads": "UMCG, OUH", "status": "Ongoing" },
+    { "title": "Sensitivity of ORN prediction to the reported dose quantity", "leads": "ICO Girona", "status": "Ongoing" },
+    { "title": "ORN data standardisation and minimum common data elements", "leads": "VHIO, MD Anderson", "status": "Ongoing" },
+    { "title": "PREDMORN-RADMAP: tooth-level dose mapping and ORN", "leads": "MD Anderson", "status": "Ongoing" },
+    { "title": "ORN vs tumour recurrence on longitudinal imaging", "leads": "VHIO", "status": "Ongoing" }
+  ]
+}

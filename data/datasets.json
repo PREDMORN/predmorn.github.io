@@ -1,0 +1,35 @@
+{
+  "_howto": "One object per dataset. Describe datasets at metadata level only: never add patient-level data, identifiers or anything not already approved for public release. status is one of: available-on-request, federated, in-preparation.",
+  "items": [
+    {
+      "id": "phase1-clinical-dvh",
+      "name": "PREDMORN Phase I: clinical and mandible DVH cohort",
+      "status": "available-on-request",
+      "summary": "Retrospective multi-institutional cohort of head and neck cancer patients treated with radiotherapy, curated for ORN NTCP modelling. Collected with a standardised data template and predefined variable codes across centres.",
+      "facts": [
+        ["Design", "Retrospective. Approximate 2:1 control-to-case matching (by primary tumour site and treatment year) at 7 institutions; population-based cohort at 1 institution"],
+        ["Institutions", "8 (UK, USA, Denmark, the Netherlands, Spain, Canada)"],
+        ["Patients", "3,928 analysed (622 ORN cases), from an initial 3,950 (630 ORN)"],
+        ["Model development", "1,184 patients (389 ORN), 6 institutions; 80/20 stratified train-test split"],
+        ["External validation", "Matched cohort: 58 patients (19 ORN). Population-based cohort: 2,687 patients (215 ORN)"],
+        ["Endpoint", "Mandibular ORN, any grade vs no ORN"],
+        ["Variables", "Clinical, demographic and treatment variables; mandible dose-volume histogram (DVH) metrics from the treatment planning CT"],
+        ["Ethics", "Local ethics or data protection approval at each institution (listed in the NTCP paper)"]
+      ],
+      "access": "Data are held in institutional repositories. Shared on reasonable request to the corresponding author, subject to a Material Transfer Agreement with each participating institution. The population-based cohort was analysed with a federated approach (scripts and aggregate results shared, not raw data).",
+      "references": ["10.1016/j.radonc.2022.09.014", "10.1016/j.ijrobp.2025.12.044"]
+    },
+    {
+      "id": "phase2-dicom",
+      "name": "PREDMORN Phase II: DICOM-RT imaging and dose cohort",
+      "status": "in-preparation",
+      "summary": "Extension of the Phase I cohort with DICOM-RT objects to support 3D dose distribution, spatial and image-based ORN modelling.",
+      "facts": [
+        ["Planned content", "Planning CT, RT Dose, RT Structure Set and RT Plan; follow-up imaging where available"],
+        ["Access model", "Under development (trusted research environment and/or federated analysis)"]
+      ],
+      "access": "Not yet available. Centres interested in contributing data should contact the consortium.",
+      "references": []
+    }
+  ]
+}

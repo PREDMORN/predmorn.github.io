@@ -1,0 +1,72 @@
+{
+  "_howto": "Add one object per output to 'items'. Required: title, authors, journal, year, doi, category. Optional: pmid, pmcid, preprint_doi, note, open_access. category is one of: consortium (PREDMORN output) or related (work by consortium members that uses or supports PREDMORN). Newest first is not required; the page sorts by year.",
+  "items": [
+    {
+      "title": "Multi-institutional Normal Tissue Complication Probability (NTCP) Prediction Model for Mandibular Osteoradionecrosis: Results from the PREDMORN Study",
+      "authors": "Humbert-Vidan L, Hansen CR, Petit S, Muñoz-Montplet C, Hueniken K, Mohamed ASR, Saunders DP, Patel V, Verduijn GM, Heemsbergen WD, van der Schaaf A, Witjes M, de Vette SPM, Moharrami M, Khan AA, Marruecos Querol J, Oliveras Cancio I, Oliver M, Reich P, Santi SA, Pearce AG, Lai SY, King AP, Hosni A, Hope AJ, Watson EE, Langendijk JA, Johansen J, Moreno AC, Fuller CD, van Dijk LV, Guerrero Urbano T",
+      "journal": "International Journal of Radiation Oncology, Biology, Physics",
+      "year": 2026,
+      "doi": "10.1016/j.ijrobp.2025.12.044",
+      "pmid": "41642169",
+      "preprint_doi": "10.1101/2025.02.10.25322026",
+      "open_access": true,
+      "category": "consortium",
+      "type": "Original article",
+      "note": "Phase I NTCP model: 3,928 patients (622 ORN cases) from 8 institutions, with external validation on a matched and a population-based cohort."
+    },
+    {
+      "title": "Protocol Letter: A multi-institutional retrospective case-control cohort investigating PREDiction models for mandibular OsteoRadioNecrosis in head and neck cancer (PREDMORN)",
+      "authors": "Humbert-Vidan L, Hansen CR, Fuller CD, Petit S, van der Schaaf A, van Dijk LV, Verduijn GM, Langendijk H, Muñoz-Montplet C, Heemsbergen W, Witjes M, Mohamed ASR, Khan AA, Marruecos Querol J, Oliveras Cancio I, Patel V, King AP, Johansen J, Guerrero Urbano T",
+      "journal": "Radiotherapy and Oncology",
+      "year": 2022,
+      "volume": "176",
+      "pages": "99-100",
+      "doi": "10.1016/j.radonc.2022.09.014",
+      "pmid": "36179801",
+      "pmcid": "PMC9727320",
+      "open_access": true,
+      "category": "consortium",
+      "type": "Protocol",
+      "note": "Study protocol for the PREDMORN Phase I case-control cohort."
+    },
+    {
+      "title": "International Expert-Based Consensus Definition, Classification Criteria, and Minimum Data Elements for Osteoradionecrosis of the Jaw: An Interdisciplinary Modified Delphi Study",
+      "authors": "Moreno AC, Watson EE, Humbert-Vidan L, Peterson DE, van Dijk LV, Guerrero Urbano T, et al.",
+      "journal": "International Journal of Radiation Oncology, Biology, Physics",
+      "year": 2025,
+      "volume": "122(2)",
+      "pages": "341-354",
+      "doi": "10.1016/j.ijrobp.2024.12.017",
+      "pmid": "39826846",
+      "pmcid": "PMC12303726",
+      "preprint_doi": "10.1101/2024.04.07.24305400",
+      "open_access": true,
+      "category": "related",
+      "type": "Consensus study",
+      "note": "ORN definition and minimum data elements; informs PREDMORN data standardisation."
+    },
+    {
+      "title": "Image-based mandibular and maxillary parcellation and annotation using computed tomography (IMPACT): a deep learning-based clinical tool for orodental dose estimation and osteoradionecrosis assessment",
+      "authors": "Humbert-Vidan L, Castelo AH, He R, van Dijk LV, Rhee DJ, Wang C, Wang HC, et al., Fuller CD, Naser MA, Moreno AC",
+      "journal": "Physics and Imaging in Radiation Oncology",
+      "year": 2025,
+      "doi": "10.1016/j.phro.2025.100817",
+      "pmid": "40894269",
+      "open_access": true,
+      "category": "related",
+      "type": "Original article",
+      "note": "Orodental auto-segmentation used in the PREDMORN-RADMAP collaboration."
+    },
+    {
+      "title": "Radiation-specific Automated Dosimetric dental, Mandible, and maxilla Annotation for Predicting Periodontal Problems (RADMAP): A semi-automated tool for dosimetric oral risk communication and osteoradionecrosis assessment",
+      "authors": "RADMAP collaboration (MD Anderson Cancer Center)",
+      "journal": "medRxiv (preprint)",
+      "year": 2025,
+      "doi": "10.1101/2025.11.23.25340237",
+      "open_access": true,
+      "category": "related",
+      "type": "Preprint",
+      "note": "Tooth-level dose mapping tool; basis of the PREDMORN-RADMAP collaboration."
+    }
+  ]
+}
