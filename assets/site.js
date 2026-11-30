@@ -91,7 +91,7 @@
         '<span class="status ' + esc(ds.status) + '">' + esc(statusLabel[ds.status] || ds.status) + "</span></header>" +
         '<div class="body"><p>' + esc(ds.summary) + "</p>" +
         '<table class="kv">' + ds.facts.map((f) => "<tr><th>" + esc(f[0]) + "</th><td>" + esc(f[1]) + "</td></tr>").join("") + "</table>" +
-        '<div class="access"><strong>Access.</strong> ' + esc(ds.access) + "</div>" +
+        (ds.access ? '<div class="access"><strong>Access.</strong> ' + esc(ds.access) + "</div>" : "") +
         (ds.references.length ? '<p class="meta" style="margin-top:12px">Described in: ' +
           ds.references.map((r) => '<a href="https://doi.org/' + esc(r) + '" target="_blank" rel="noopener">' + esc(r) + "</a>").join(" · ") + "</p>" : "") +
         "</div></article>"

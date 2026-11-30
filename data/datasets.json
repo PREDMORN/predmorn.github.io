@@ -1,5 +1,5 @@
 {
-  "_howto": "One card per data type. Metadata level only: never add patient-level data, identifiers, or per-centre details not cleared for public release. status is one of: available-on-request, federated, in-preparation.",
+  "_howto": "One card per data type. Metadata level only: never add patient-level data, identifiers, or per-centre details not cleared for public release. status is one of: available-on-request, federated, in-preparation. Access conditions are stated once on datasets.html (Data access section), not per card.",
   "items": [
     {
       "id": "clinical",
@@ -20,7 +20,6 @@
           "ORN NTCP modelling (3,928 patients, 622 ORN cases, 8 institutions)"
         ]
       ],
-      "access": "Data are held at the contributing institutions. Shared on reasonable request, subject to a Material Transfer Agreement with each participating institution. Where data cannot leave a centre, analyses are run with a federated approach (scripts and aggregate results shared, not raw data).",
       "references": [
         "10.1016/j.radonc.2022.09.014",
         "10.1016/j.ijrobp.2025.12.044"
@@ -45,7 +44,6 @@
           "Case-control (approximately 2:1 matching by tumour site and treatment year) at most centres; population-based cohort at one centre"
         ]
       ],
-      "access": "Data are held at the contributing institutions. Shared on reasonable request, subject to a Material Transfer Agreement with each participating institution. Where data cannot leave a centre, analyses are run with a federated approach (scripts and aggregate results shared, not raw data).",
       "references": [
         "10.1016/j.radonc.2022.09.014",
         "10.1016/j.ijrobp.2025.12.044"
@@ -70,7 +68,6 @@
           "ORN NTCP modelling (key predictors included mandible D30% and V70Gy)"
         ]
       ],
-      "access": "Data are held at the contributing institutions. Shared on reasonable request, subject to a Material Transfer Agreement with each participating institution. Where data cannot leave a centre, analyses are run with a federated approach (scripts and aggregate results shared, not raw data).",
       "references": [
         "10.1016/j.radonc.2022.09.014",
         "10.1016/j.ijrobp.2025.12.044"
@@ -88,10 +85,9 @@
         ],
         [
           "Access model",
-          "Under development (trusted research environment and/or federated analysis)"
+          "Planned for inclusion in the KCL Trusted Research Environment"
         ]
       ],
-      "access": "Collection in progress. Centres interested in contributing data should contact the consortium.",
       "references": []
     }
   ]
