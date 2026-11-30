@@ -1,0 +1,94 @@
+{
+  "_howto": "One card per data type. Metadata level only: never add patient-level data, identifiers, or per-centre details not cleared for public release. status is one of: available-on-request, federated, in-preparation. Access conditions are stated once on datasets.html (Data access section), not per card.",
+  "items": [
+    {
+      "id": "clinical",
+      "name": "Clinical, demographic and treatment variables",
+      "status": "available-on-request",
+      "summary": "Patient, tumour and treatment characteristics collected with a standardised data template and predefined variable codes across centres.",
+      "facts": [
+        [
+          "Content",
+          "Demographics, tumour site and stage, treatment details, smoking status and pre-RT dental extractions"
+        ],
+        [
+          "Format",
+          "Tabular, one row per patient, harmonised coding"
+        ],
+        [
+          "Used in",
+          "ORN NTCP modelling (3,928 patients, 622 ORN cases, 8 institutions)"
+        ]
+      ],
+      "references": [
+        "10.1016/j.radonc.2022.09.014",
+        "10.1016/j.ijrobp.2025.12.044"
+      ]
+    },
+    {
+      "id": "outcome",
+      "name": "ORN outcome data",
+      "status": "available-on-request",
+      "summary": "Mandibular ORN status for each patient, as recorded at each centre.",
+      "facts": [
+        [
+          "Content",
+          "ORN diagnosis (any grade vs no ORN)"
+        ],
+        [
+          "Definitions",
+          "Harmonisation towards the international consensus ORN definition and minimum data elements is ongoing"
+        ],
+        [
+          "Design",
+          "Case-control (approximately 2:1 matching by tumour site and treatment year) at most centres; population-based cohort at one centre"
+        ]
+      ],
+      "references": [
+        "10.1016/j.radonc.2022.09.014",
+        "10.1016/j.ijrobp.2025.12.044"
+      ]
+    },
+    {
+      "id": "dvh",
+      "name": "Mandible dose-volume histogram (DVH) data",
+      "status": "available-on-request",
+      "summary": "Mandible DVHs exported from the treatment planning system, used to derive dosimetric predictors such as Dx% and VxGy.",
+      "facts": [
+        [
+          "Content",
+          "Cumulative mandible DVH per patient, from the treatment planning CT"
+        ],
+        [
+          "Format",
+          "Tabular DVH export (dose bins vs relative volume)"
+        ],
+        [
+          "Used in",
+          "ORN NTCP modelling (key predictors included mandible D30% and V70Gy)"
+        ]
+      ],
+      "references": [
+        "10.1016/j.radonc.2022.09.014",
+        "10.1016/j.ijrobp.2025.12.044"
+      ]
+    },
+    {
+      "id": "dicom",
+      "name": "DICOM-RT imaging and dose data",
+      "status": "in-preparation",
+      "summary": "DICOM-RT objects to support 3D dose distribution, spatial dose-response and image-based ORN modelling.",
+      "facts": [
+        [
+          "Content",
+          "Planning CT, RT Dose, RT Structure Set and RT Plan; follow-up imaging where available"
+        ],
+        [
+          "Access model",
+          "Planned for inclusion in the KCL Trusted Research Environment"
+        ]
+      ],
+      "references": []
+    }
+  ]
+}

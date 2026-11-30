@@ -1,0 +1,33 @@
+{
+  "_howto": "Add one object per PREDMORN consortium output to 'items'. Required: title, authors, journal, year, doi. Optional: volume, pages, pmid, pmcid, preprint_doi, open_access, type, note. The page sorts by year.",
+  "items": [
+    {
+      "title": "Multi-institutional Normal Tissue Complication Probability (NTCP) Prediction Model for Mandibular Osteoradionecrosis: Results from the PREDMORN Study",
+      "authors": "Humbert-Vidan L, Hansen CR, Petit S, Muñoz-Montplet C, Hueniken K, Mohamed ASR, Saunders DP, Patel V, Verduijn GM, Heemsbergen WD, van der Schaaf A, Witjes M, de Vette SPM, Moharrami M, Khan AA, Marruecos Querol J, Oliveras Cancio I, Oliver M, Reich P, Santi SA, Pearce AG, Lai SY, King AP, Hosni A, Hope AJ, Watson EE, Langendijk JA, Johansen J, Moreno AC, Fuller CD, van Dijk LV, Guerrero Urbano T",
+      "journal": "International Journal of Radiation Oncology, Biology, Physics",
+      "year": 2026,
+      "doi": "10.1016/j.ijrobp.2025.12.044",
+      "pmid": "41642169",
+      "preprint_doi": "10.1101/2025.02.10.25322026",
+      "open_access": true,
+      "category": "consortium",
+      "type": "Original article",
+      "note": "NTCP model development and external validation: 3,928 patients (622 ORN cases) from 8 institutions, with external validation on a matched and a population-based cohort."
+    },
+    {
+      "title": "Protocol Letter: A multi-institutional retrospective case-control cohort investigating PREDiction models for mandibular OsteoRadioNecrosis in head and neck cancer (PREDMORN)",
+      "authors": "Humbert-Vidan L, Hansen CR, Fuller CD, Petit S, van der Schaaf A, van Dijk LV, Verduijn GM, Langendijk H, Muñoz-Montplet C, Heemsbergen W, Witjes M, Mohamed ASR, Khan AA, Marruecos Querol J, Oliveras Cancio I, Patel V, King AP, Johansen J, Guerrero Urbano T",
+      "journal": "Radiotherapy and Oncology",
+      "year": 2022,
+      "volume": "176",
+      "pages": "99-100",
+      "doi": "10.1016/j.radonc.2022.09.014",
+      "pmid": "36179801",
+      "pmcid": "PMC9727320",
+      "open_access": true,
+      "category": "consortium",
+      "type": "Protocol",
+      "note": "Study protocol for the PREDMORN multi-institutional case-control cohort."
+    }
+  ]
+}
