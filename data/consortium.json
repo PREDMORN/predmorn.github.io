@@ -54,6 +54,12 @@
       "short": "PMCC",
       "city": "Toronto, ON",
       "country": "Canada"
+    },
+    {
+      "name": "Vall d'Hebron Institute of Oncology",
+      "short": "VHIO",
+      "city": "Barcelona",
+      "country": "Spain"
     }
   ],
   "projects": [
