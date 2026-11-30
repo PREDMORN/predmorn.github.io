@@ -109,7 +109,7 @@
         d.projects.map((p) => "<tr><td>" + esc(p.title) + "</td><td>" + esc(p.leads) + "</td><td>" + esc(p.status) + "</td></tr>").join("") +
         "</tbody></table>";
       if ($("#lead")) $("#lead").innerHTML =
-        "<strong>" + esc(d.lead.name) + "</strong>, " + esc(d.lead.role) + "<br>" + esc(d.lead.affiliation) +
+        "<strong>" + esc(d.lead.name) + "</strong><br>" + esc(d.lead.affiliation) +
         '<br><a href="mailto:' + esc(d.lead.email) + '">' + esc(d.lead.email) + "</a>";
     }).catch((e) => fail($("#inst-list") || $("#proj-list"), e));
   }
