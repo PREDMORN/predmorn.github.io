@@ -1,34 +1,97 @@
 {
-  "_howto": "One object per dataset. Describe datasets at metadata level only: never add patient-level data, identifiers or anything not already approved for public release. status is one of: available-on-request, federated, in-preparation.",
+  "_howto": "One card per data type. Metadata level only: never add patient-level data, identifiers, or per-centre details not cleared for public release. status is one of: available-on-request, federated, in-preparation.",
   "items": [
     {
-      "id": "phase1-clinical-dvh",
-      "name": "PREDMORN Phase I: clinical and mandible DVH cohort",
+      "id": "clinical",
+      "name": "Clinical, demographic and treatment variables",
       "status": "available-on-request",
-      "summary": "Retrospective multi-institutional cohort of head and neck cancer patients treated with radiotherapy, curated for ORN NTCP modelling. Collected with a standardised data template and predefined variable codes across centres.",
+      "summary": "Patient, tumour and treatment characteristics collected with a standardised data template and predefined variable codes across centres.",
       "facts": [
-        ["Design", "Retrospective. Approximate 2:1 control-to-case matching (by primary tumour site and treatment year) at 7 institutions; population-based cohort at 1 institution"],
-        ["Institutions", "8 (UK, USA, Denmark, the Netherlands, Spain, Canada)"],
-        ["Patients", "3,928 analysed (622 ORN cases), from an initial 3,950 (630 ORN)"],
-        ["Model development", "1,184 patients (389 ORN), 6 institutions; 80/20 stratified train-test split"],
-        ["External validation", "Matched cohort: 58 patients (19 ORN). Population-based cohort: 2,687 patients (215 ORN)"],
-        ["Endpoint", "Mandibular ORN, any grade vs no ORN"],
-        ["Variables", "Clinical, demographic and treatment variables; mandible dose-volume histogram (DVH) metrics from the treatment planning CT"],
-        ["Ethics", "Local ethics or data protection approval at each institution (listed in the NTCP paper)"]
+        [
+          "Content",
+          "Demographics, tumour site and stage, treatment details, smoking status and pre-RT dental extractions"
+        ],
+        [
+          "Format",
+          "Tabular, one row per patient, harmonised coding"
+        ],
+        [
+          "Used in",
+          "ORN NTCP modelling (3,928 patients, 622 ORN cases, 8 institutions)"
+        ]
       ],
-      "access": "Data are held in institutional repositories. Shared on reasonable request to the corresponding author, subject to a Material Transfer Agreement with each participating institution. The population-based cohort was analysed with a federated approach (scripts and aggregate results shared, not raw data).",
-      "references": ["10.1016/j.radonc.2022.09.014", "10.1016/j.ijrobp.2025.12.044"]
+      "access": "Data are held at the contributing institutions. Shared on reasonable request, subject to a Material Transfer Agreement with each participating institution. Where data cannot leave a centre, analyses are run with a federated approach (scripts and aggregate results shared, not raw data).",
+      "references": [
+        "10.1016/j.radonc.2022.09.014",
+        "10.1016/j.ijrobp.2025.12.044"
+      ]
     },
     {
-      "id": "phase2-dicom",
-      "name": "PREDMORN Phase II: DICOM-RT imaging and dose cohort",
-      "status": "in-preparation",
-      "summary": "Extension of the Phase I cohort with DICOM-RT objects to support 3D dose distribution, spatial and image-based ORN modelling.",
+      "id": "outcome",
+      "name": "ORN outcome data",
+      "status": "available-on-request",
+      "summary": "Mandibular ORN status for each patient, as recorded at each centre.",
       "facts": [
-        ["Planned content", "Planning CT, RT Dose, RT Structure Set and RT Plan; follow-up imaging where available"],
-        ["Access model", "Under development (trusted research environment and/or federated analysis)"]
+        [
+          "Content",
+          "ORN diagnosis (any grade vs no ORN)"
+        ],
+        [
+          "Definitions",
+          "Harmonisation towards the international consensus ORN definition and minimum data elements is ongoing"
+        ],
+        [
+          "Design",
+          "Case-control (approximately 2:1 matching by tumour site and treatment year) at most centres; population-based cohort at one centre"
+        ]
       ],
-      "access": "Not yet available. Centres interested in contributing data should contact the consortium.",
+      "access": "Data are held at the contributing institutions. Shared on reasonable request, subject to a Material Transfer Agreement with each participating institution. Where data cannot leave a centre, analyses are run with a federated approach (scripts and aggregate results shared, not raw data).",
+      "references": [
+        "10.1016/j.radonc.2022.09.014",
+        "10.1016/j.ijrobp.2025.12.044"
+      ]
+    },
+    {
+      "id": "dvh",
+      "name": "Mandible dose-volume histogram (DVH) data",
+      "status": "available-on-request",
+      "summary": "Mandible DVHs exported from the treatment planning system, used to derive dosimetric predictors such as Dx% and VxGy.",
+      "facts": [
+        [
+          "Content",
+          "Cumulative mandible DVH per patient, from the treatment planning CT"
+        ],
+        [
+          "Format",
+          "Tabular DVH export (dose bins vs relative volume)"
+        ],
+        [
+          "Used in",
+          "ORN NTCP modelling (key predictors included mandible D30% and V70Gy)"
+        ]
+      ],
+      "access": "Data are held at the contributing institutions. Shared on reasonable request, subject to a Material Transfer Agreement with each participating institution. Where data cannot leave a centre, analyses are run with a federated approach (scripts and aggregate results shared, not raw data).",
+      "references": [
+        "10.1016/j.radonc.2022.09.014",
+        "10.1016/j.ijrobp.2025.12.044"
+      ]
+    },
+    {
+      "id": "dicom",
+      "name": "DICOM-RT imaging and dose data",
+      "status": "in-preparation",
+      "summary": "DICOM-RT objects to support 3D dose distribution, spatial dose-response and image-based ORN modelling.",
+      "facts": [
+        [
+          "Content",
+          "Planning CT, RT Dose, RT Structure Set and RT Plan; follow-up imaging where available"
+        ],
+        [
+          "Access model",
+          "Under development (trusted research environment and/or federated analysis)"
+        ]
+      ],
+      "access": "Collection in progress. Centres interested in contributing data should contact the consortium.",
       "references": []
     }
   ]

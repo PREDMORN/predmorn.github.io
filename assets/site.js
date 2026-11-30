@@ -105,7 +105,7 @@
       if ($("#inst-list")) $("#inst-list").innerHTML = d.institutions.map((i) =>
         '<div class="card"><h3>' + esc(i.short) + "</h3><p>" + esc(i.name) + '</p><p class="meta">' + esc(i.city) + ", " + esc(i.country) + "</p></div>").join("");
       if ($("#proj-list")) $("#proj-list").innerHTML =
-        "<table class=\"list\"><thead><tr><th>Study</th><th>Lead centre(s)</th><th>Status</th></tr></thead><tbody>" +
+        "<table class=\"list\"><thead><tr><th>Project</th><th>Lead centre(s)</th><th>Status</th></tr></thead><tbody>" +
         d.projects.map((p) => "<tr><td>" + esc(p.title) + "</td><td>" + esc(p.leads) + "</td><td>" + esc(p.status) + "</td></tr>").join("") +
         "</tbody></table>";
       if ($("#lead")) $("#lead").innerHTML =
