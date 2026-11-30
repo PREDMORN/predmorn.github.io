@@ -25,13 +25,12 @@ The site is plain HTML, CSS and JavaScript. There is no build step: GitHub Pages
   "pmid": "optional",
   "preprint_doi": "optional",
   "open_access": true,
-  "category": "consortium",
   "type": "Original article",
   "note": "One sentence on what the paper reports."
 }
 ```
 
-- `category`: `consortium` for PREDMORN outputs, `related` for work by consortium members that uses or supports PREDMORN.
+- Only PREDMORN consortium outputs are listed.
 - Remember the comma between entries. GitHub shows an error if the JSON is invalid.
 - Order does not matter; the page sorts by year.
 
